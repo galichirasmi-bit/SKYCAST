@@ -1,0 +1,223 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="SKYCAST - A real-time weather dashboard powered by live weather API data.">
+
+    <meta name="author" content="Your Name">
+
+    <meta name="theme-color" content="#080d20">
+
+    <title>SKYCAST | Live Weather Dashboard</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- JavaScript -->
+    <script src="script.js" defer></script>
+
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- HEADER -->
+        <header class="header">
+
+            <div class="logo">
+                <span class="logo-icon">☁</span>
+                <h1>SKYCAST</h1>
+            </div>
+
+            <p class="header-tagline">
+                Your weather, your world.
+            </p>
+
+        </header>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <!-- INTRODUCTION -->
+            <section class="welcome-section">
+
+                <h2>Discover Your Weather</h2>
+
+                <p>
+                    Get accurate, real-time weather updates
+                    for any city around the world.
+                </p>
+
+            </section>
+
+
+            <!-- SEARCH SECTION -->
+            <section class="search-section">
+
+                <form id="searchForm">
+
+                    <div class="search-box">
+
+                        <span class="search-icon">⌕</span>
+
+                        <input
+                            type="text"
+                            id="cityInput"
+                            placeholder="Enter city name..."
+                            autocomplete="off"
+                            aria-label="Enter city name"
+                            required
+                        >
+
+                        <button type="submit" id="searchBtn">
+                            Search
+                        </button>
+
+                    </div>
+
+                </form>
+
+                <p id="statusMessage" role="status" aria-live="polite"></p>
+
+            </section>
+
+
+            <!-- WEATHER DASHBOARD -->
+            <section class="weather-dashboard" id="weatherDashboard">
+
+                <!-- CURRENT WEATHER -->
+                <div class="weather-card current-weather">
+
+                    <div class="location-info">
+
+                        <div>
+                            <h2 id="cityName">--</h2>
+                            <p id="countryName">--</p>
+                        </div>
+
+                        <span class="weather-icon" id="weatherIcon">
+                            🌤️
+                        </span>
+
+                    </div>
+
+                    <div class="temperature-info">
+
+                        <h1 id="temperature">--°C</h1>
+
+                        <p id="weatherDescription">
+                            Weather condition
+                        </p>
+
+                        <p class="feels-like">
+                            Feels like
+                            <span id="feelsLike">--°C</span>
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- WEATHER METRICS -->
+                <div class="weather-details">
+
+                    <!-- HUMIDITY -->
+                    <div class="weather-card detail-card">
+
+                        <span class="detail-icon">💧</span>
+
+                        <h3>Humidity</h3>
+
+                        <p id="humidity">--%</p>
+
+                    </div>
+
+
+                    <!-- WIND SPEED -->
+                    <div class="weather-card detail-card">
+
+                        <span class="detail-icon">💨</span>
+
+                        <h3>Wind Speed</h3>
+
+                        <p id="windSpeed">-- m/s</p>
+
+                    </div>
+
+
+                    <!-- UV INDEX -->
+                    <div class="weather-card detail-card">
+
+                        <span class="detail-icon">☀️</span>
+
+                        <h3>UV Index</h3>
+
+                        <p id="uvIndex">--</p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- TEMPERATURE RANGE -->
+                <div class="weather-card temperature-range">
+
+                    <h3>Temperature Overview</h3>
+
+                    <div class="temperature-range-details">
+
+                        <div>
+                            <span>🌡️</span>
+                            <p>Maximum</p>
+                            <h3 id="maxTemp">--°C</h3>
+                        </div>
+
+                        <div>
+                            <span>❄️</span>
+                            <p>Minimum</p>
+                            <h3 id="minTemp">--°C</h3>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+
+        <!-- FOOTER -->
+        <footer class="footer">
+
+            <p>
+                © 2026 SKYCAST.
+                Designed with ☁️ and curiosity.
+            </p>
+
+            <p>
+                Powered by OpenWeather API
+            </p>
+
+        </footer>
+
+    </div>
+
+</body>
+
+</html>
